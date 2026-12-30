@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Physics-QRA: Pipeline Risk Assessment (Muhlbauer Definitive Approach Baseline)"
+message: "If you use this software or methodology documentation, please cite it as below."
+type: software
+authors:
+  - family-names: Muhlbauer
+    given-names: W. Kent
+    affiliation: "WKM Consultancy, LLC"
+    email: "wkm@pipelinerisk.com"
+repository-code: "https://github.com/pipelinerisk/pipeline-risk"
+url: "https://pipelinerisk.org"
+abstract: >-
+  A transparent, physics-based Quantitative Risk Assessment (QRA) baseline engine
+  implementing the Muhlbauer Definitive Approach using the Exposure-Mitigation-Resistance
+  (EMR) framework, Weibull time-dependent limit-state modeling, and the four-factor
+  physical Hazard Zone Consequence of Failure (CoF) calculation.
+keywords:
+  - pipeline risk assessment
+  - quantitative risk assessment
+  - QRA
+  - exposure mitigation resistance
+  - EMR
+  - integrity management
+  - Muhlbauer
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"
+references:
+  - type: book
+    title: "Pipeline Risk Assessment: The Definitive Approach and Its Role in Risk Management"
+    authors:
+      - family-names: Muhlbauer
+        given-names: W. Kent
+    year: 2015
+    publisher:
+      name: "Expert Publishing, LLC"
+    url: "https://pipelinerisk.net/pipeline-risk-assessment-the-definitive-approach-and-its-role-in-risk-management/"

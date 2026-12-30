@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - README.md
+    - PL_Risk_Muhlbauer.ipynb
+    - docs/emr-fof-cof.md
+    - docs/why-emr.md
+
+website:
+  title: "Physics-QRA (Muhlbauer Definitive Approach)"
+  navbar:
+    left:
+      - href: README.md
+        text: Overview
+      - href: PL_Risk_Muhlbauer.ipynb
+        text: Baseline Notebook
+      - href: docs/emr-fof-cof.md
+        text: EMR & CoF Method
+      - href: docs/why-emr.md
+        text: Why EMR Generalizes
+    right:
+      - text: "pipelinerisk.org"
+        href: https://pipelinerisk.org
+      - text: "pipelinerisk.net"
+        href: https://pipelinerisk.net
+      - text: "pipelinerisk.com"
+        href: https://pipelinerisk.com
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-copy: true
+
+execute:
+  enabled: false
