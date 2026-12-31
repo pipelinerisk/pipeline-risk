@@ -6,7 +6,7 @@ title: "Why EMR Works for All Engineered Structures"
 
 ## Purpose
 
-This document explains why the Muhlbauer **Exposure–Mitigation–Resistance (EMR)** method—originally developed for pipelines—is inherently applicable to any engineered structure or distributed asset system. It positions EMR as a universal risk-assessment framework grounded in physical reality rather than industry-specific assumptions.
+This document explains why the **Exposure–Mitigation–Resistance (EMR)** method—originally developed for pipelines—is inherently applicable to any engineered structure or distributed asset system. It positions EMR as a universal risk-assessment framework grounded in physical reality rather than industry-specific assumptions.
 
 ---
 

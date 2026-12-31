@@ -1,14 +1,14 @@
 ---
-title: "EMR for Frequency of Failure (FoF) and the Muhlbauer Consequence Method"
+title: "EMR for Frequency of Failure (FoF) and the Four-Factor Consequence Method"
 ---
 
-# EMR for Frequency of Failure (FoF) and the Muhlbauer Consequence Method
+# EMR for Frequency of Failure (FoF) and the Four-Factor Consequence Method
 
 ## Overview
 
-The Muhlbauer Exposure–Mitigation–Resistance (EMR) method provides a modern, engineering-based approach to the **probability side** of Quantitative Risk Assessment (QRA). It replaces traditional, data-heavy statistical models with a transparent, deterministic structure that evaluates the **Frequency of Failure (FoF)** using engineering estimates rather than historical failure rates alone.
+The Exposure–Mitigation–Resistance (EMR) method provides a modern, engineering-based approach to the **probability side** of Quantitative Risk Assessment (QRA). It replaces traditional, data-heavy statistical models with a transparent, deterministic structure that evaluates the **Frequency of Failure (FoF)** using engineering estimates rather than historical failure rates alone.
 
-On the **consequence side**, the Muhlbauer method simplifies the complex world of Consequence of Failure (CoF) into four multiplicative components:
+On the **consequence side**, the Definitive Approach simplifies the complex world of Consequence of Failure (CoF) into four multiplicative components:
 
 $$\text{CoF} = \text{Spill/Release} \times \text{Spread} \times \text{Product Hazard} \times \text{Receptor Count}$$
 
@@ -50,11 +50,11 @@ This makes EMR a superior method for modern QRA probability modeling.
 
 ---
 
-## 2. Muhlbauer's Simplified Consequence of Failure (CoF) Method
+## 2. Simplified Consequence of Failure (CoF) Method
 
 ### 2.1 The Four-Factor CoF Structure
 
-The Muhlbauer CoF method expresses consequence as:
+The four-factor CoF method expresses consequence as:
 
 $$
 \text{CoF} = \text{Spill/Release} \times \text{Spread} \times \text{Product Hazard} \times \text{Receptor Count}
@@ -86,7 +86,7 @@ The four-factor structure:
 - Allows consistent comparison across segments or assets
 - Directly leads to risk management opportunities
 
-It is one of the reasons the Muhlbauer method is widely adopted. Multiplying these factors together shows that CoF is significantly changed by changes in **any one** of the factors.
+Multiplying these factors together shows that CoF is significantly changed by changes in **any one** of the factors.
 
 ---
 
@@ -94,7 +94,7 @@ It is one of the reasons the Muhlbauer method is widely adopted. Multiplying the
 
 ### 3.1 The Need for Modification
 
-The original Muhlbauer CoF method assumes a **hazard zone**, such as:
+The original four-factor CoF method assumes a **hazard zone**, such as:
 
 - Pipeline rupture impact radius
 - Thermal radiation zone
@@ -120,7 +120,11 @@ The remaining two factors — product hazard and receptor count — remain uncha
 
 - EMR provides a **new, engineering-based method** for the **Frequency of Failure (FoF)** portion of QRA.
 - It replaces traditional statistical probability models with a deterministic Exposure–Mitigation–Resistance structure.
-- Muhlbauer's CoF method simplifies consequence into four multiplicative factors with clear physical units.
+- The four-factor CoF method simplifies consequence into four multiplicative factors with clear physical units.
 - For non-hazard-zone assets, only the **spill/release and spread definitions** need modification; the rest of the CoF structure remains valid.
 
-This combined approach makes the Muhlbauer EMR method a powerful, generalizable framework for risk assessment across all infrastructure types.
+This combined approach makes EMR a powerful, generalizable framework for risk assessment across all infrastructure types.
+
+---
+
+*Methodology documented in* Pipeline Risk Assessment: The Definitive Approach and Its Role in Risk Management *(W. Kent Muhlbauer, PE).*

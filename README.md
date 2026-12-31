@@ -1,4 +1,4 @@
-# Physics-QRA: Pipeline Risk Assessment (Muhlbauer Definitive Approach)
+# Physics-QRA: Pipeline Risk Assessment (The Definitive Approach Baseline)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pipelinerisk/pipeline-risk/blob/main/PL_Risk_Muhlbauer.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -6,7 +6,7 @@
 > **Part of the PipelineRisk Ecosystem:**  
 > [Technical Knowledge Base (pipelinerisk.org)](https://pipelinerisk.org) · [Certifications & Book (pipelinerisk.net)](https://pipelinerisk.net) · [WKM Consultancy (pipelinerisk.com)](https://pipelinerisk.com)
 
-This repository provides a transparent, physics-based **Quantitative Risk Assessment (QRA)** reference implementation of the **Muhlbauer Definitive Approach**. It rejects arbitrary indexing and scoring models in favor of verifiable physical calculations built on the **Exposure–Mitigation–Resistance (EMR)** framework, establishing a direct foundation for fully **Probabilistic Risk Assessment (PRA)**.
+This repository provides a transparent, physics-based **Quantitative Risk Assessment (QRA)** reference implementation of **The Definitive Approach**. It rejects arbitrary indexing and scoring models in favor of verifiable physical calculations built on the **Exposure–Mitigation–Resistance (EMR)** framework, establishing a direct foundation for fully **Probabilistic Risk Assessment (PRA)**.
 
 ---
 
